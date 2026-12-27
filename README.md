@@ -3,17 +3,17 @@ Hi, I'm AdBean — Software Engineer, working on [RisingWave](https://risingwave
 <!--START_SECTION:waka-->
 
 ```txt
-From: 25 August 2022 - To: 24 December 2026
+From: 25 August 2022 - To: 25 December 2026
 
-Total Time: 4,171 hrs 10 mins
+Total Time: 4,177 hrs 26 mins
 
-Go                            1,310 hrs 5 mins      >>>>>>>>-----------------   31.41 %
-TypeScript                    567 hrs 28 mins       >>>----------------------   13.60 %
-Markdown                      566 hrs 51 mins       >>>----------------------   13.59 %
-C++                           459 hrs 50 mins       >>>----------------------   11.02 %
-Other                         269 hrs 31 mins       >>-----------------------   06.46 %
+Go                            1,310 hrs 5 mins      >>>>>>>>-----------------   31.36 %
+Markdown                      568 hrs 49 mins       >>>----------------------   13.62 %
+TypeScript                    567 hrs 28 mins       >>>----------------------   13.58 %
+C++                           459 hrs 50 mins       >>>----------------------   11.01 %
+Other                         273 hrs 50 mins       >>-----------------------   06.56 %
 JavaScript                    181 hrs 36 mins       >------------------------   04.35 %
-Python                        177 hrs 7 mins        >------------------------   04.25 %
+Python                        177 hrs 7 mins        >------------------------   04.24 %
 Bash                          61 hrs 28 mins        -------------------------   01.47 %
 ```
 
