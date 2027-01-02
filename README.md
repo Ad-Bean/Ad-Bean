@@ -3,7 +3,7 @@ Hi, I'm AdBean — Software Engineer, working on [RisingWave](https://risingwave
 <!--START_SECTION:waka-->
 
 ```txt
-From: 25 August 2022 - To: 30 December 2026
+From: 25 August 2022 - To: 31 December 2026
 
 Total Time: 4,185 hrs 2 mins
 
